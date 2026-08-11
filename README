@@ -1,0 +1,134 @@
+# Drag & Drop Image Upload
+
+A simple and interactive **Drag & Drop Image Upload** component built with **HTML, CSS, and JavaScript**.
+
+Users can either browse for an image using the file picker or drag and drop an image directly into the upload area. The selected image is validated and displayed as a preview.
+
+## ✨ Features
+
+* 📁 Browse and select an image from your device
+* 🖱️ Drag & drop image upload
+* 🖼️ Instant image preview
+* ✅ Supports JPG, JPEG, and PNG images
+* ❌ Invalid file type detection
+* 🔄 Visual feedback while dragging a file
+* 📱 Clean and simple user interface
+* 🎨 Styled with custom CSS
+* 🔤 Uses the Poppins Google Font
+* ⭐ Font Awesome image icon
+
+## 🛠️ Technologies Used
+
+* **HTML5**
+* **CSS3**
+* **JavaScript**
+* **Font Awesome**
+* **Google Fonts – Poppins**
+
+## 📂 Project Structure
+
+```text
+drag-drop-image-upload/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/drag-drop-image-upload.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd drag-drop-image-upload
+```
+
+### 3. Open the project
+
+Simply open `index.html` in your web browser.
+
+No build tools, dependencies, or server configuration are required.
+
+## 💻 How It Works
+
+The upload interface contains a hidden file input and a **Browse File** button. Clicking the button triggers the hidden file input.
+
+When a file is selected, JavaScript checks its MIME type. The project currently accepts:
+
+```text
+image/jpeg
+image/jpg
+image/png
+```
+
+If the file is valid, `FileReader` reads the image and converts it into a data URL, which is then displayed inside the upload container as a preview.
+
+The project also handles drag-and-drop events. While a file is dragged over the upload area, the interface changes to indicate that the file can be released.
+
+## 🎯 Supported File Types
+
+| File Type | Supported |
+| --------- | --------- |
+| JPG       | ✅         |
+| JPEG      | ✅         |
+| PNG       | ✅         |
+| GIF       | ❌         |
+| WEBP      | ❌         |
+| SVG       | ❌         |
+| PDF       | ❌         |
+
+## 🎨 UI
+
+The upload area uses a dotted border, centered layout, rounded corners, and a shadow to create a clean upload interface. When a file is dragged over the area, the border changes to indicate the active drop state.
+
+After a valid image is uploaded, the preview fills the upload container using `object-fit: cover`.
+
+## 📸 Usage
+
+The component can be used as a starting point for:
+
+* Image upload forms
+* Profile picture uploaders
+* Product image upload
+* Portfolio image upload
+* Gallery applications
+* Admin dashboards
+* CMS interfaces
+
+## 🔮 Possible Improvements
+
+Future versions could include:
+
+* Multiple image uploads
+* Image size validation
+* File size limits
+* Image compression
+* Upload progress indicator
+* Remove/reset image button
+* Image cropping
+* WEBP support
+* Server-side image upload
+* Backend/API integration
+* Mobile-specific improvements
+
+## 📄 License
+
+This project is open source and available for personal and educational use.
+
+---
+
+### Author
+
+**Md. Iftakhar Islam**
+
+Frontend Developer
+
+* GitHub: `https://github.com/MrIftakhar`
+* Portfolio: `https://mriftakhar.github.io/my-portfolio/`
